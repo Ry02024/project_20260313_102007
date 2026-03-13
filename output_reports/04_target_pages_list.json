@@ -1,0 +1,42 @@
+[
+  {
+    "title": "ホーム",
+    "file_name": "index.html",
+    "purpose": "Society 5.0とデータサイエンスの交点を提示し、各詳細セクションへの論理的な誘導を行う。"
+  },
+  {
+    "title": "VISION",
+    "file_name": "vision/index.html",
+    "purpose": "個別最適化の哲学とデータサイエンスPDCAの論理的背景を語り、長期的パートナーとしての信頼を醸成する。"
+  },
+  {
+    "title": "SOLUTIONS",
+    "file_name": "solutions/index.html",
+    "purpose": "垂直立ち上げプロセスと技術的優位性を明示し、導入の具体像と投資対効果を提示する。"
+  },
+  {
+    "title": "INSIGHTS",
+    "file_name": "insights/index.html",
+    "purpose": "技術ブログやケーススタディを通じて、最新の知見と理論の実装結果を公開し、専門性を証明する。"
+  },
+  {
+    "title": "ABOUT",
+    "file_name": "about/index.html",
+    "purpose": "知の集積体としてのチーム紹介および法人概要を提示し、組織としての実在性と信頼性を担保する。"
+  },
+  {
+    "title": "CONTACT",
+    "file_name": "contact/index.html",
+    "purpose": "共創パートナーやクライアントからの相談・問い合わせを受け付ける、ビジネス拡大のゲートウェイ。"
+  },
+  {
+    "title": "プライバシーポリシー",
+    "file_name": "legal/privacy-policy/index.html",
+    "purpose": "法令遵守に基づき個人情報の取り扱い方針を明示し、サイト利用者の法的安全性を確保する。"
+  },
+  {
+    "title": "利用規約",
+    "file_name": "legal/terms/index.html",
+    "purpose": "本サイトの利用条件を明確にし、提供サービスに関する権利義務関係を定義する。"
+  }
+]

@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<!-- キャッシュ無効化タグ（開発用・即時反映のため） -->
+<meta content="no-cache, no-store, must-revalidate" http-equiv="Cache-Control"/>
+<meta content="no-cache" http-equiv="Pragma"/>
+<meta content="0" http-equiv="Expires"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CONTACT | 魂の羅針盤：Brand Identity Genesis</title>
+<meta content="共創パートナーやクライアントからの相談・問い合わせを受け付ける、ビジネス拡大のゲートウェイ。" name="description"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;family=Outfit:wght@300;600&amp;display=swap" rel="stylesheet"/>
+<style>
+    :root { --bg-primary: #0a0a0a; --text-primary: #ffffff; }
+    html.light-mode { --bg-primary: #ffffff; --text-primary: #1a1a1a; }
+    body { font-family: 'Inter', sans-serif; background-color: var(--bg-primary); color: var(--text-primary); transition: background-color 0.3s; }
+    main { padding-top: 5rem; } /* ヘッダー固定による重なり・レイアウト崩れを強制解消 */
+    .gradient-text { background: linear-gradient(135deg, #2dd4bf, #3b82f6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+</style>
+<script>
+(function() {
+    const savedTheme = localStorage.getItem('theme') || 'dark';
+    if (savedTheme === 'light') {
+        document.documentElement.classList.add('light-mode');
+    }
+})();
+</script>
+<style>
+        /* === Tailwind CDN 読み込み前のフォールバック CSS === */
+        body {
+            background-color: #0a101f;
+            color: #e0e6f0;
+        }
+        header {
+            background-color: rgba(10, 16, 31, 0.8);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border-bottom: 1px solid rgba(79, 140, 255, 0.2);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+        header nav > div.flex {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        /* デスクトップナビ: CDN読み込み前でも表示 */
+        @media (min-width: 768px) {
+            header .desktop-nav {
+                display: flex !important;
+                align-items: center;
+                gap: 2rem;
+            }
+            header .mobile-menu-btn {
+                display: none !important;
+            }
+        }
+        @media (max-width: 767px) {
+            header .desktop-nav {
+                display: none !important;
+            }
+            header .mobile-menu-btn {
+                display: block !important;
+            }
+        }
+        header .desktop-nav a {
+            color: #e0e6f0;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        </style></head>
+<body>
+<header class="fixed top-0 left-0 w-full z-[100] backdrop-blur-2xl bg-black/80 border-b border-white/5 transition-all duration-500">
+<div class="max-w-[1440px] mx-auto px-6 h-16 md:h-20 flex justify-between items-center whitespace-nowrap overflow-hidden">
+<!-- ロゴ：画像2の通り、ブランド名とサブタイトルを繊細に配置 -->
+<a class="text-lg md:text-xl font-bold tracking-tighter text-white hover:opacity-80 transition flex items-baseline gap-3" href="../index.html">
+      魂の羅針盤 <span class="text-[10px] md:text-xs font-light tracking-[0.2em] text-slate-400 uppercase">Brand Identity Genesis</span>
+</a>
+<!-- ナビ：画像2のスタイルをスマホでも工夫して維持 -->
+<nav class="hidden md:flex items-center gap-10 text-[10px] tracking-[0.35em] uppercase font-bold text-slate-100" id="desktop-nav">
+<ul class="flex items-center gap-10">
+<li><a class="hover:text-teal-400 transition" href="../index.html">HOME</a></li>
+<li><a class="hover:text-teal-400 transition" href="../vision/index.html">VISION</a></li>
+<li><a class="hover:text-teal-400 transition" href="../solutions/index.html">SOLUTIONS</a></li>
+<li><a class="hover:text-teal-400 transition" href="../insights/index.html">INSIGHTS</a></li>
+<li><a class="hover:text-teal-400 transition" href="../about/index.html">ABOUT</a></li>
+<li><a class="hover:text-teal-400 transition" href="index.html">CONTACT</a></li>
+<li><a class="hover:text-teal-400 transition" href="../legal/privacy-policy/index.html">プライバシーポリシー</a></li>
+<li><a class="hover:text-teal-400 transition" href="../legal/terms/index.html">利用規約</a></li>
+</ul>
+</nav>
+<!-- 右端アクション -->
+<div class="flex items-center gap-6">
+<button class="hover:text-teal-400 transition-colors" id="theme-toggle">
+<svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="5"></circle><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path></svg>
+</button>
+<button class="md:hidden flex flex-col gap-1.5 p-2 focus:outline-none" id="mobile-menu-btn">
+<span class="w-6 h-[1.5px] bg-white transition-all"></span>
+<span class="w-6 h-[1.5px] bg-white transition-all"></span>
+</button>
+</div>
+</div>
+<!-- モバイル用メニュー：強調されたスライドイン。不透明に変更して視認性を確保 -->
+<div class="hidden fixed top-0 right-0 w-80 h-full bg-black z-[110] border-l border-white/10 p-12 transition-all duration-300 transform translate-x-full shadow-2xl" id="mobile-menu">
+<div class="flex justify-between items-start mb-20">
+<div class="text-[10px] tracking-[0.4em] text-slate-500 uppercase font-bold">Menu</div>
+<button class="text-slate-400 hover:text-white transition text-xs tracking-[0.2em] font-light" id="mobile-menu-close">CLOSE</button>
+</div>
+<ul class="flex flex-col gap-10 text-[13px] tracking-[0.4em] text-slate-100 uppercase font-semibold">
+<li><a class="hover:text-teal-400 transition" href="../index.html">HOME</a></li>
+<li><a class="hover:text-teal-400 transition" href="../vision/index.html">VISION</a></li>
+<li><a class="hover:text-teal-400 transition" href="../solutions/index.html">SOLUTIONS</a></li>
+<li><a class="hover:text-teal-400 transition" href="../insights/index.html">INSIGHTS</a></li>
+<li><a class="hover:text-teal-400 transition" href="../about/index.html">ABOUT</a></li>
+<li><a class="hover:text-teal-400 transition" href="index.html">CONTACT</a></li>
+<li><a class="hover:text-teal-400 transition" href="../legal/privacy-policy/index.html">プライバシーポリシー</a></li>
+<li><a class="hover:text-teal-400 transition" href="../legal/terms/index.html">利用規約</a></li>
+</ul>
+<div class="mt-12 mb-8">
+<div class="text-[9px] tracking-[0.3em] text-teal-500/50 uppercase font-bold mb-4">Latest Insights</div>
+<ul class="flex flex-col gap-1 text-[11px] tracking-[0.1em] text-slate-300 normal-case font-medium">
+<li><a class="group flex items-center justify-between hover:text-teal-400 transition py-2 border-b border-white/5" href="../vision/index.html"><span class="truncate">VISION</span><span class="text-[8px] bg-teal-500/20 text-teal-400 px-1.5 py-0.5 rounded ml-2 shrink-0">NEW</span></a></li>
+<li><a class="group flex items-center justify-between hover:text-teal-400 transition py-2 border-b border-white/5" href="../solutions/index.html"><span class="truncate">SOLUTIONS</span><span class="text-[8px] bg-teal-500/20 text-teal-400 px-1.5 py-0.5 rounded ml-2 shrink-0">NEW</span></a></li>
+<li><a class="group flex items-center justify-between hover:text-teal-400 transition py-2 border-b border-white/5" href="../insights/index.html"><span class="truncate">INSIGHTS</span><span class="text-[8px] bg-teal-500/20 text-teal-400 px-1.5 py-0.5 rounded ml-2 shrink-0">NEW</span></a></li>
+<li><a class="group flex items-center justify-between hover:text-teal-400 transition py-2 border-b border-white/5" href="../about/index.html"><span class="truncate">ABOUT</span><span class="text-[8px] bg-teal-500/20 text-teal-400 px-1.5 py-0.5 rounded ml-2 shrink-0">NEW</span></a></li>
+<li><a class="group flex items-center justify-between hover:text-teal-400 transition py-2 border-b border-white/5" href="index.html"><span class="truncate">CONTACT</span><span class="text-[8px] bg-teal-500/20 text-teal-400 px-1.5 py-0.5 rounded ml-2 shrink-0">NEW</span></a></li>
+</ul>
+</div>
+<div class="mt-auto pt-10 border-t border-white/5">
+<p class="text-[9px] tracking-[0.2em] text-slate-600 uppercase font-medium line-clamp-1">© 魂の羅針盤：Brand Identity Genesis</p>
+</div>
+</div>
+</header>
+<main>
+<article style="background-color: var(--bg-primary); color: var(--text-primary); line-height: 1.8; font-family: 'Inter', 'Noto Sans JP', sans-serif;">
+<!-- Hero Section -->
+<section style="padding: 120px 5% 80px; text-align: center; max-width: 1200px; margin: 0 auto;">
+<h1 class="gradient-text" style="font-size: clamp(3rem, 8vw, 5rem); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 24px; background: linear-gradient(135deg, var(--accent-teal), var(--accent-blue)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+            CONTACT
+        </h1>
+<p style="font-size: 1.25rem; color: var(--text-secondary); max-width: 700px; margin: 0 auto; line-height: 1.6;">
+            共創の始まりは、一つの対話から。あなたのビジョンに「魂」を吹き込み、確かな形へと昇華させるためのゲートウェイです。
+        </p>
+</section>
+<!-- Core Philosophy Section -->
+<section style="padding: 60px 5%; max-width: 1000px; margin: 0 auto;">
+<div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 24px; padding: 40px; margin-bottom: 80px;">
+<h2 style="font-size: 1.75rem; margin-bottom: 24px; display: flex; align-items: center; gap: 12px;">
+<span style="width: 32px; height: 2px; background: var(--accent-teal); display: inline-block;"></span>
+                プロジェクトの羅針盤を共に描く
+            </h2>
+<p style="color: var(--text-secondary); margin-bottom: 32px;">
+                私たちのコンタクトフォームは、単なる情報の受け皿ではありません。それは、あなたの想いや課題を言語化し、理想の未来（ゴール）を定義するための最初のステップです。
+                以下の3つの柱に基づき、最適なコミュニケーションをデザインいたします。
+            </p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
+<div style="padding: 24px; border-radius: 16px; background: rgba(255, 255, 255, 0.02);">
+<h3 style="font-size: 1.1rem; margin-bottom: 12px; color: var(--accent-teal);">1. 信頼の構築</h3>
+<p style="font-size: 0.9rem; color: var(--text-secondary);">名刺代わりの存在を超え、確固たるアイデンティティを確立したい企業・活動の相談。</p>
+</div>
+<div style="padding: 24px; border-radius: 16px; background: rgba(255, 255, 255, 0.02);">
+<h3 style="font-size: 1.1rem; margin-bottom: 12px; color: var(--accent-blue);">2. 成果への加速</h3>
+<p style="font-size: 0.9rem; color: var(--text-secondary);">集客・販売・成約。具体的なKPIに基づき、ビジネスを成長させるための戦略的相談。</p>
+</div>
+<div style="padding: 24px; border-radius: 16px; background: rgba(255, 255, 255, 0.02);">
+<h3 style="font-size: 1.1rem; margin-bottom: 12px; color: #fff;">3. 想いの発信</h3>
+<p style="font-size: 0.9rem; color: var(--text-secondary);">理念やこだわりを深く浸透させ、熱狂的なファン（共鳴者）を増やすためのクリエイティブな相談。</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Form Section -->
+<section style="padding: 0 5% 100px; max-width: 800px; margin: 0 auto;">
+<form style="display: grid; gap: 32px;">
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<label style="font-size: 0.85rem; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.1em;">Name / お名前</label>
+<input onblur="this.style.borderColor='rgba(255,255,255,0.2)'" onfocus="this.style.borderColor='var(--accent-teal)'" placeholder="例：山田 太郎" style="background: transparent; border: none; border-bottom: 1px solid rgba(255, 255, 255, 0.2); padding: 12px 0; color: var(--text-primary); outline: none; transition: border-color 0.3s;" type="text"/>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<label style="font-size: 0.85rem; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.1em;">Email / メールアドレス</label>
+<input onblur="this.style.borderColor='rgba(255,255,255,0.2)'" onfocus="this.style.borderColor='var(--accent-teal)'" placeholder="example@domain.com" style="background: transparent; border: none; border-bottom: 1px solid rgba(255, 255, 255, 0.2); padding: 12px 0; color: var(--text-primary); outline: none; transition: border-color 0.3s;" type="email"/>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<label style="font-size: 0.85rem; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.1em;">Inquiry Type / お問い合わせ種別</label>
+<select style="background: transparent; border: none; border-bottom: 1px solid rgba(255, 255, 255, 0.2); padding: 12px 0; color: var(--text-primary); outline: none; appearance: none; cursor: pointer;">
+<option style="background: var(--bg-primary);">選択してください</option>
+<option style="background: var(--bg-primary);">新規プロジェクトのご相談（集客・ブランディング）</option>
+<option style="background: var(--bg-primary);">パートナーシップ・協業について</option>
+<option style="background: var(--bg-primary);">採用・キャリアに関するお問い合わせ</option>
+<option style="background: var(--bg-primary);">その他</option>
+</select>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<label style="font-size: 0.85rem; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.1em;">Message / ご相談内容</label>
+<textarea onblur="this.style.borderColor='rgba(255,255,255,0.2)'" onfocus="this.style.borderColor='var(--accent-teal)'" placeholder="プロジェクトの目的、現在の課題、目指したい姿などをお聞かせください。" rows="6" style="background: transparent; border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 12px; padding: 16px; color: var(--text-primary); outline: none; transition: border-color 0.3s; resize: vertical;"></textarea>
+</div>
+<div style="text-align: center; margin-top: 24px;">
+<p style="font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 24px;">
+                    送信前に <a href="../legal/privacy-policy/index.html" style="color: var(--accent-teal); text-decoration: none; border-bottom: 1px solid var(--accent-teal);">プライバシーポリシー</a> をご確認ください。
+                </p>
+<button style="background: linear-gradient(135deg, var(--accent-teal), var(--accent-blue)); color: #fff; border: none; padding: 20px 60px; border-radius: 50px; font-weight: 700; cursor: pointer; transition: transform 0.3s, box-shadow 0.3s; box-shadow: 0 10px 30px rgba(0, 200, 255, 0.2);" type="submit">
+                    この内容で送信する
+                </button>
+</div>
+</form>
+</section>
+<!-- Access/Additional Info -->
+<section style="padding: 80px 5%; background: rgba(255, 255, 255, 0.01); border-top: 1px solid rgba(255, 255, 255, 0.05);">
+<div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 60px;">
+<div>
+<h2 style="font-size: 1.5rem; margin-bottom: 24px;">Office</h2>
+<p style="color: var(--text-secondary); margin-bottom: 16px;">
+                    〒150-0002<br/>
+                    東京都渋谷区渋谷 2-1-1<br/>
+                    Creative Hub Aoyama
+                </p>
+<p style="color: var(--text-secondary);">
+                    Email: contact@example.com<br/>
+                    Hours: 10:00 - 19:00 (JST)
+                </p>
+</div>
+<div>
+<h2 style="font-size: 1.5rem; margin-bottom: 24px;">Follow Us</h2>
+<div style="display: flex; gap: 20px;">
+<a href="#" style="color: var(--text-primary); text-decoration: none; font-weight: 600;">LinkedIn</a>
+<a href="#" style="color: var(--text-primary); text-decoration: none; font-weight: 600;">X (Twitter)</a>
+<a href="#" style="color: var(--text-primary); text-decoration: none; font-weight: 600;">Instagram</a>
+</div>
+<p style="color: var(--text-secondary); margin-top: 24px; font-size: 0.9rem;">
+                    最新のインサイトやプロジェクトの舞台裏はSNSでも発信しています。
+                </p>
+</div>
+</div>
+</section>
+<!-- Footer Space / Related Links -->
+<div style="padding: 100px 5% 40px; max-width: 1200px; margin: 0 auto;">
+<div class="related-links" style="margin-top: 4rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2rem;">
+<h3 style="margin-bottom: 2rem; font-size: 1.2rem; letter-spacing: 2px; color: var(--accent-teal);">NEXT STEP: プライバシーポリシー</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+<a href="../legal/privacy-policy/index.html" style="text-decoration: none; color: inherit;">
+<div class="value-card" style="padding: 1.5rem; background: rgba(255,255,255,0.03); border-radius: 0.5rem; border: 1px solid rgba(45, 212, 191, 0.3); transition: 0.3s;">
+<h4 class="gradient-text" style="font-size: 1rem; margin-bottom: 8px;">プライバシーポリシー</h4>
+<p style="font-size: 0.8rem; color: var(--text-secondary);">法令遵守に基づき個人情報の取り扱い方針を明示し、サイト利用者の法的安全性を確保する。...</p>
+<div style="margin-top: 10px; font-size: 0.7rem; font-weight: bold; color: var(--accent-teal);">RECOMMENDED NEXT STEP →</div>
+</div>
+</a>
+<a href="../about/index.html" style="text-decoration: none; color: inherit;">
+<div class="value-card" style="padding: 1.5rem; background: rgba(255,255,255,0.03); border-radius: 0.5rem; border: 1px solid rgba(255,255,255,0.05); transition: 0.3s;">
+<h4 class="gradient-text" style="font-size: 1rem; margin-bottom: 8px;">ABOUT</h4>
+<p style="font-size: 0.8rem; color: var(--text-secondary);">知の集積体としてのチーム紹介および法人概要を提示し、組織としての実在性と信頼性を担保する。...</p>
+</div>
+</a>
+<a href="../insights/index.html" style="text-decoration: none; color: inherit;">
+<div class="value-card" style="padding: 1.5rem; background: rgba(255,255,255,0.03); border-radius: 0.5rem; border: 1px solid rgba(255,255,255,0.05); transition: 0.3s;">
+<h4 class="gradient-text" style="font-size: 1rem; margin-bottom: 8px;">INSIGHTS</h4>
+<p style="font-size: 0.8rem; color: var(--text-secondary);">技術ブログやケーススタディを通じて、最新の知見と理論の実装結果を公開し、専門性を証明する。...</p>
+</div>
+</a>
+</div></div>
+</div>
+</article>
+<div class="contents-grid" id="listing-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; width: 100%;">
+<h2 class="section-title gradient-text" style="grid-column: 1/-1; margin-bottom: 20px;">CONTACT 関連コンテンツ</h2>
+</div>
+</main>
+<footer class="bg-black text-slate-400 py-20 border-t border-white/5">
+<div class="max-w-[1440px] mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20">
+<div class="col-span-1 md:col-span-2">
+<div class="text-white font-bold text-xl tracking-tighter mb-6">
+          魂の羅針盤 <span class="text-xs font-light tracking-[0.2em] text-slate-500 block mt-1 uppercase">Brand Identity Genesis</span>
+</div>
+<p class="text-sm leading-relaxed max-w-md text-slate-400">
+          あなたの想いを言語化し、唯一無二のブランドアイデンティティを構築する。未来を照らす「魂の羅針盤」として、本質的な価値を世界へ届けます。
+        </p>
+</div>
+<div>
+<h4 class="text-white text-[10px] tracking-[0.3em] uppercase font-bold mb-8">Navigation</h4>
+<ul class="flex flex-col gap-4 text-[11px] tracking-widest uppercase">
+<li><a class="hover:text-teal-400 transition" href="../index.html">HOME</a></li>
+<li><a class="hover:text-teal-400 transition" href="../vision/index.html">VISION</a></li>
+<li><a class="hover:text-teal-400 transition" href="../solutions/index.html">SOLUTIONS</a></li>
+<li><a class="hover:text-teal-400 transition" href="../insights/index.html">INSIGHTS</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white text-[10px] tracking-[0.3em] uppercase font-bold mb-8">Information</h4>
+<ul class="flex flex-col gap-4 text-[11px] tracking-widest uppercase">
+<li><a class="hover:text-teal-400 transition" href="../about/index.html">ABOUT</a></li>
+<li><a class="hover:text-teal-400 transition" href="index.html">CONTACT</a></li>
+<li><a class="hover:text-teal-400 transition" href="../legal/privacy-policy/index.html">プライバシーポリシー</a></li>
+<li><a class="hover:text-teal-400 transition" href="../legal/terms/index.html">利用規約</a></li>
+</ul>
+</div>
+</div>
+<div class="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-[10px] tracking-[0.2em] text-slate-500 uppercase">© 魂の羅針盤：Brand Identity Genesis</p>
+<div class="flex gap-8 text-[10px] tracking-[0.2em] text-slate-600">
+<span class="hover:text-teal-400 transition cursor-default">EST. 2024</span>
+</div>
+</div>
+</div>
+</footer>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    // 1. Mobile Menu (Enhanced Logic)
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileClose = document.getElementById('mobile-menu-close');
+    const mobileMenu = document.getElementById('mobile-menu');
+    
+    const toggleMenu = (show) => {
+        if (!mobileMenu) return;
+        if (show) {
+            mobileMenu.classList.remove('hidden');
+            requestAnimationFrame(() => {
+                mobileMenu.classList.remove('translate-x-full');
+            });
+            document.body.style.overflow = 'hidden';
+        } else {
+            mobileMenu.classList.add('translate-x-full');
+            setTimeout(() => {
+                mobileMenu.classList.add('hidden');
+            }, 300);
+            document.body.style.overflow = '';
+        }
+    };
+
+    if (mobileBtn) {
+        mobileBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            toggleMenu(true);
+        });
+    }
+    if (mobileClose) mobileClose.addEventListener('click', () => toggleMenu(false));
+    
+    // 背景クリックで閉じる
+    document.addEventListener('click', (e) => {
+        if (mobileMenu && !mobileMenu.classList.contains('hidden') && !mobileMenu.contains(e.target) && (!mobileBtn || !mobileBtn.contains(e.target))) {
+            toggleMenu(false);
+        }
+    });
+
+    // 2. Theme Toggle Logic
+    const themeBtn = document.getElementById('theme-toggle');
+    if (themeBtn) {
+        const currentTheme = localStorage.getItem('theme') || 'dark';
+        if (currentTheme === 'light') document.documentElement.classList.add('light-mode');
+        
+        themeBtn.addEventListener('click', () => {
+            const isLight = document.documentElement.classList.toggle('light-mode');
+            localStorage.setItem('theme', isLight ? 'light' : 'dark');
+        });
+    }
+});
+</script>
+
+    <script>
+        (function() {
+            function setupToggle(btn) {
+                const html = document.documentElement;
+                const sunIcon = btn.querySelector('#sun-icon') || document.getElementById('sun-icon');
+                const moonIcon = btn.querySelector('#moon-icon') || document.getElementById('moon-icon');
+
+                function updateIcons(isLight) {
+                    if (sunIcon && moonIcon) {
+                        if (isLight) {
+                            sunIcon.classList.remove('hidden');
+                            moonIcon.classList.add('hidden');
+                        } else {
+                            sunIcon.classList.add('hidden');
+                            moonIcon.classList.remove('hidden');
+                        }
+                    }
+                }
+
+                const currentTheme = localStorage.getItem('theme') || 'dark';
+                updateIcons(currentTheme === 'light');
+
+                btn.addEventListener('click', () => {
+                    const isLight = html.classList.toggle('light-mode');
+                    const newTheme = isLight ? 'light' : 'dark';
+                    localStorage.setItem('theme', newTheme);
+                    updateIcons(isLight);
+                });
+            }
+
+            const themeToggle = document.getElementById('theme-toggle');
+            if (!themeToggle) {
+                const header = document.querySelector('header .container') || document.querySelector('header') || document.body;
+                const fallbackBtn = document.createElement('button');
+                fallbackBtn.id = 'theme-toggle';
+                fallbackBtn.className = 'p-2 rounded-full border border-white/10 hover:bg-white/5 transition-colors ml-4';
+                fallbackBtn.innerHTML = `
+                    <svg id="sun-icon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h1M4 12H3m15.364-6.364l.707.707M6.343 17.657l.707.707M17.657 17.657l-.707.707M6.343 6.343l-.707.707ZM12 5a7 7 0 100 14 7 7 0 000-14z"></path></svg>
+                    <svg id="moon-icon" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 118.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+                `;
+                header.appendChild(fallbackBtn);
+                setupToggle(fallbackBtn);
+            } else {
+                setupToggle(themeToggle);
+            }
+        })();
+    </script>
+
+</body>
+</html>
